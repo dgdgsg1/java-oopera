@@ -15,6 +15,7 @@ public class Show {
     }
 
     public String getTitle() {
+
         return title;
     }
 
