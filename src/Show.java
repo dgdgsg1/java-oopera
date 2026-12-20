@@ -27,7 +27,7 @@ public class Show {
 
     public void addActor(Actor newActor) {
         if (listOfActors.contains(newActor)) {
-            System.out.println("акой актёр уже есть в спектакле!");
+            System.out.println("Такой актёр уже есть в спектакле!");
         } else {
             listOfActors.add(newActor);
             System.out.println("Актер " + newActor + " добавлен!");
@@ -45,5 +45,12 @@ public class Show {
         System.out.println("Актёр с фамилией: "+surnameToReplace+" не найден.");
         }
 
+    public void InfoOfDirector() {
+
+        director.toString();
     }
+
+    }
+
+
 

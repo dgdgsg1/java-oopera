@@ -15,7 +15,7 @@ public class Theatre {
         Show show = new Show("Opa", 120, director1, new ArrayList<>());
         Opera opera = new Opera(30, musicAuthor, "Либретто оперы", "Gor", 2, director2
         , new ArrayList<>());
-        Balet balet = new Balet(choreographer, musicAuthor, "Либретто балета", "Gora", 2
+        Ballet balet = new Ballet(choreographer, musicAuthor, "Либретто балета", "Gora", 2
                 , director2
                 , new ArrayList<>());
 
@@ -28,6 +28,8 @@ public class Theatre {
         balet.addActor(actor2);
         balet.addActor(actor3);
 
+        String string = director1.toString();
+
         System.out.println("Актёры обычного спектакля: ");
             show.printListOfActors();
 
@@ -39,7 +41,7 @@ public class Theatre {
 
 
         System.out.println("Замена актера в опере:");
-        opera.replaceActor(actor2, "Сидорова");
+        opera.replaceActor(actor2, "Иванова");
         opera.printListOfActors();
 
         // 6. Пытаемся заменить в другом спектакле несуществующего актёра.

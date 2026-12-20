@@ -1,9 +1,9 @@
 import java.util.ArrayList;
 
-public class Balet extends MusicalShow{
+public class Ballet extends MusicalShow{
     private String choreographer;
 
-    public Balet(String choreographer, String musicAuthor, String librettoText,String title, int duration,
+    public Ballet(String choreographer, String musicAuthor, String librettoText,String title, int duration,
                  Director director,
                  ArrayList<Actor> listOfActors){
         super(musicAuthor, librettoText, title, duration, director,
