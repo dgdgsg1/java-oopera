@@ -15,7 +15,7 @@ public class Theatre {
         Show show = new Show("Opa", 120, director1, new ArrayList<>());
         Opera opera = new Opera(30, musicAuthor, "Либретто оперы", "Gor", 2, director2
         , new ArrayList<>());
-        Ballet balet = new Ballet(choreographer, musicAuthor, "Либретто балета", "Gora", 2
+        Ballet ballet = new Ballet(choreographer, musicAuthor, "Либретто балета", "Gora", 2
                 , director2
                 , new ArrayList<>());
 
@@ -25,8 +25,8 @@ public class Theatre {
         opera.addActor(actor1);
         opera.addActor(actor3);
 
-        balet.addActor(actor2);
-        balet.addActor(actor3);
+        ballet.addActor(actor2);
+        ballet.addActor(actor3);
 
         String string = director1.toString();
 
@@ -37,7 +37,7 @@ public class Theatre {
             opera.printListOfActors();
 
         System.out.println("Актёры балета: ");
-            balet.printListOfActors();
+            ballet.printListOfActors();
 
 
         System.out.println("Замена актера в опере:");
@@ -46,14 +46,14 @@ public class Theatre {
 
         // 6. Пытаемся заменить в другом спектакле несуществующего актёра.
         System.out.println("Попытка замены несуществующего актера в балете:");
-        balet.replaceActor(actor1, "Неизвестный");
+        ballet.replaceActor(actor1, "Неизвестный");
 
         // 7. Для оперного и балетного спектакля выводим текст либретто.
         System.out.println("Либретто оперы:");
         opera.printLibrettoText();
 
         System.out.println("Либретто балета:");
-        balet.printLibrettoText();
+        ballet.printLibrettoText();
     }
 }
 
