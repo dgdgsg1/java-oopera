@@ -29,6 +29,7 @@ public class Theatre {
         ballet.addActor(actor3);
 
         String string = director1.toString();
+        System.out.println(string);
 
         System.out.println("Актёры обычного спектакля: ");
             show.printListOfActors();
